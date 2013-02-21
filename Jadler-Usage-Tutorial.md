@@ -4,11 +4,11 @@
  
  <p>Let's have a simple component with one operation: </p>
  
- <pre>
+ ```java
  public interface AccountGetter {
    Account getAccount(String id);
  }
- </pre>
+ ```
  
  <p>An implementation of this component is supposed to send a GET http request to <tt>/accounts/{id}</tt>
  where <tt>{id}</tt> stands for the method <tt>id</tt> parameter, deserialize the http response to
