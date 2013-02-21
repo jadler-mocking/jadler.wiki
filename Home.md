@@ -1,1 +1,1 @@
-Welcome to the jadler wiki!
+Welcome to Jadler, Java http mocking library.
