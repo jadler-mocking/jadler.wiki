@@ -21,7 +21,7 @@
  
  <p>Let's write such an integration test using <a href="http://junit.org" target="_blank">jUnit</a>:</p>
  
- <pre> 
+```java
  ...
  import static net.jadler.Jadler.*;
  ...
@@ -59,7 +59,7 @@
      assertThat(account.getId(), is(ID));
    }
  }
- </pre>
+```
  
  <p>There are three main parts of this test. The <em>setUp</em> phase just initializes Jadler (this includes
  starting a stub http server as well), while the <em>tearDown</em> phase just closes all resources. Nothing
