@@ -1,23 +1,3 @@
-<div class="header">
-<div class="subTitle">net.jadler</div>
-<h2 title="Class Jadler" class="title">Class Jadler</h2>
-</div>
-<div class="contentContainer">
-<ul class="inheritance">
-<li><a href="http://docs.oracle.com/javase/6/docs/api/java/lang/Object.html?is-external=true" title="class or interface in java.lang">java.lang.Object</a></li>
-<li>
-<ul class="inheritance">
-<li>net.jadler.Jadler</li>
-</ul>
-</li>
-</ul>
-<div class="description">
-<ul class="blockList">
-<li class="blockList">
-<hr>
-<br>
-<pre>public final class <span class="strong">Jadler</span>
-extends <a href="http://docs.oracle.com/javase/6/docs/api/java/lang/Object.html?is-external=true" title="class or interface in java.lang">Object</a></pre>
 <div class="block"><p>This class is a gateway to the whole Jadler library. Jadler is a powerful yet simple to use 
  http mocking library for writing integration tests in the http environment. It provides a convenient way
  to create a stub http server which serves all http requests sent during a test execution
