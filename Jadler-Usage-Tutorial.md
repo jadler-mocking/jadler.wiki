@@ -1,7 +1,4 @@
-<div class="block"><p>This class is a gateway to the whole Jadler library. Jadler is a powerful yet simple to use 
- http mocking library for writing integration tests in the http environment. It provides a convenient way
- to create a stub http server which serves all http requests sent during a test execution
- by returning a stub response according to the defined rules.</p>
+<div class="block"><p>Jadler is a powerful yet simple to use http mocking library for writing integration tests in the http environment. It provides a convenient way to create a stub http server which serves all http requests sent during a test execution by returning a stub response according to the defined rules.</p>
  
  <h3>Jadler Usage Basics</h3>
  
