@@ -4,20 +4,19 @@ If you need a simple way to create a stub http server in your integration tests,
 
 ```java
 @Test
-public void testPostMethod() {
+public void getAccount() {
 
     onRequest()
-        .havingMethodEqualTo("POST")
-        .havingURIEqualTo("/projects")
-        .havingBody(not(isEmptyOrNullString()))
-        .havingHeaderEqualTo("Content-Type", "application/json")
+        .havingMethodEqualTo("GET")
+        .havingURIEqualTo("/projects/1")
+        .havingBody(isEmptyOrNullString())
+        .havingHeaderEqualTo("Accept", "application/json")
     .respond()
         .withTimeout(2, SECONDS)
-        .withStatus(201)
-        .withBody("{\\"project\\":{\\"id\\" : 1}}")
+        .withStatus(200)
+        .withBody("{&#92;\"project\\":{\\"id\\" : 1}}")
         .withEncoding(Charset.forName("UTF-8"))
-        .withContentType("application/json; charset=UTF-8")
-        .withHeader("Location", "/projects/1");
+        .withContentType("application/json; charset=UTF-8");
 ```
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
