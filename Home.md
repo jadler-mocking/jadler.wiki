@@ -14,7 +14,7 @@ public void getAccount() {
     .respond()
         .withTimeout(2, SECONDS)
         .withStatus(200)
-        .withBody("{&#92;\"project\\":{\\"id\\" : 1}}")
+        .withBody("{\\"project\\":{\\"id\\" : 1}}")
         .withEncoding(Charset.forName("UTF-8"))
         .withContentType("application/json; charset=UTF-8");
 ```
