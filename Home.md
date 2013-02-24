@@ -8,7 +8,7 @@ public void testPostMethod() {
     onRequest()
         .havingMethodEqualTo("POST")
         .havingURIEqualTo("/projects")
-        .havingBodyEqualTo("{\"project\":{}}")
+        .havingBodyEqualTo("{\\"project\\":{}}")
         .havingHeaderEqualTo("Content-Type", "application/json")
     .respond()
         .withTimeout(2, SECONDS)
