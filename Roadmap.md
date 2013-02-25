@@ -5,4 +5,4 @@
 ## 1.1.0
 * http mocking (verifying) support
 * https support
-* JUnit support improvement
+* jUnit support improvement
