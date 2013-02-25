@@ -28,5 +28,5 @@ public void getAccount() {
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
 * [Complete Documentation](http://jadler-mocking.github.com/jadler/)
-* Changelist
+* [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
 * Roadmap
