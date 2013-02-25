@@ -8,15 +8,21 @@ public void getAccount() {
 
     onRequest()
         .havingMethodEqualTo("GET")
-        .havingURIEqualTo("/projects/1")
+        .havingURIEqualTo("/accounts/1")
         .havingBody(isEmptyOrNullString())
         .havingHeaderEqualTo("Accept", "application/json")
     .respond()
         .withTimeout(2, SECONDS)
         .withStatus(200)
-        .withBody("{\\"project\\":{\\"id\\" : 1}}")
+        .withBody("{\\"account\\":{\\"id\\" : 1}}")
         .withEncoding(Charset.forName("UTF-8"))
         .withContentType("application/json; charset=UTF-8");
+
+    final AccountService service = new AccountServiceRestImpl("http", "localhost", port());
+    final Account account = service.getAccount(1);
+       
+     assertThat(account, is(notNullValue()));
+     assertThat(account.getId(), is(1));
 ```
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
