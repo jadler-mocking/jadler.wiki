@@ -21,10 +21,12 @@ public void getAccount() {
     final AccountService service = new AccountServiceRestImpl("http", "localhost", port());
     final Account account = service.getAccount(1);
        
-     assertThat(account, is(notNullValue()));
-     assertThat(account.getId(), is(1));
+    assertThat(account, is(notNullValue()));
+    assertThat(account.getId(), is(1));
+}
 ```
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
 * [Complete Documentation](http://jadler-mocking.github.com/jadler/)
-* 
+* Changelist
+* Roadmap
