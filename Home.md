@@ -31,7 +31,7 @@ public void getAccount() {
 
 # What's new
 ## 2013-03-18
-Jadler 0.9.5 released! Special thanks to @mention benky.
+Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@jumarko](https://github.com/jumarko)
 
 * [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
 * [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
