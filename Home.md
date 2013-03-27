@@ -31,14 +31,14 @@ public void getAccount() {
 
 # What's new
 ## 2013-03-18
-Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@jumarko](https://github.com/jumarko)
+Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@jumarko](https://github.com/jumarko) for their contributions!
 
 * [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
 * [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
 
 
 # Adding Jadler
-Adding Jadler to your Java project is as simple as putting following lines to the Maven ```pom.xml``` file:
+To add Jadler to your Java project just put the following lines to the Maven ```pom.xml``` file:
 
 ```xml
 aaa
