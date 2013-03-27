@@ -32,6 +32,8 @@ public void getAccount() {
 ## 2013-03-18
 * Jadler 0.9.5 released!
 
+***
+
 * [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
 * [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
 
