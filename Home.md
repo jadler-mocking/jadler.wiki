@@ -38,3 +38,8 @@ public void getAccount() {
 * [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
 
 # Adding Jadler
+Adding Jadler to your Java project is as simple as putting following lines to the Maven ```pom.xml``` file:
+
+```xml
+aaa
+```
