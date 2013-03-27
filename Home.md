@@ -38,8 +38,12 @@ Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@l
 
 
 # Adding Jadler
-To add Jadler to your Java project just put the following lines to the Maven ```pom.xml``` file:
+To add Jadler to your Java project just put the following dependency to the Maven ```pom.xml``` file:
 
 ```xml
-aaa
+<dependency>
+    <groupId>net.jadler</groupId>
+    <artifactId>jadler-all</artifactId>
+    <version>0.9.5</version>
+</dependency>
 ```
