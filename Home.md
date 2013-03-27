@@ -2,6 +2,17 @@ Welcome to Jadler, Java http mocking library.
 
 If you need a simple way to create a stub http server in your integration tests, look no further!
 
+# What's new
+## 2013-03-18
+* Jadler 0.9.5 released!
+
+***
+
+* [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
+* [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
+
+# Usage
+
 ```java
 @Test
 public void getAccount() {
@@ -27,15 +38,6 @@ public void getAccount() {
 ```
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
 * [Complete Documentation](http://jadler-mocking.github.com/jadler/)
-
-# What's new
-## 2013-03-18
-* Jadler 0.9.5 released!
-
-***
-
-* [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
-* [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
 
 # Adding Jadler
 Adding Jadler to your Java project is as simple as putting following lines to the Maven ```pom.xml``` file:
