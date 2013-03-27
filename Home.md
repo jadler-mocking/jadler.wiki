@@ -26,6 +26,8 @@ public void getAccount() {
 }
 ```
 # What's new
+* Jadler 0.9.5 released!
+
 # Adding Jadler
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
