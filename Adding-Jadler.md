@@ -17,3 +17,17 @@ Instead of adding all Jadler components automatically to your project you can ju
 
 * ```jadler-core``` - base Jadler module, mandatory for Jadler usage
 * ```jadler-jetty``` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used.
+
+```xml
+<dependency>
+    <groupId>net.jadler</groupId>
+    <artifactId>jadler-core</artifactId>
+    <version>0.9.5</version>
+</dependency>
+
+<dependency>
+    <groupId>net.jadler</groupId>
+    <artifactId>jadler-jetty</artifactId>
+    <version>0.9.5</version>
+</dependency>
+```
