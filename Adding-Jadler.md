@@ -7,6 +7,7 @@ The easiest way to add Jadler to a Maven based project is putting the ```jadler-
     <groupId>net.jadler</groupId>
     <artifactId>jadler-all</artifactId>
     <version>0.9.5</version>
+    <scope>test</scope>
 </dependency>
 ```
 
@@ -18,16 +19,20 @@ Instead of adding all Jadler components automatically to your project you can ju
 * ```jadler-core``` - base Jadler module, mandatory for Jadler usage
 * ```jadler-jetty``` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used.
 
+To add both modules to a Maven based projects just put the following dependencies to the ```pom.xml``` file:
+
 ```xml
 <dependency>
     <groupId>net.jadler</groupId>
     <artifactId>jadler-core</artifactId>
     <version>0.9.5</version>
+    <scope>test</scope>
 </dependency>
 
 <dependency>
     <groupId>net.jadler</groupId>
     <artifactId>jadler-jetty</artifactId>
     <version>0.9.5</version>
+    <scope>test</scope>
 </dependency>
 ```
