@@ -51,4 +51,4 @@ To add Jadler to your Java project just put the following dependency to the Mave
 </dependency>
 ```
 
-* [More on Jadler Addition](https://github.com/jadler-mocking/jadler/wiki/Adding-Jadler)
+* [More on Adding Jadler](https://github.com/jadler-mocking/jadler/wiki/Adding-Jadler)
