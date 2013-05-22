@@ -1,6 +1,6 @@
 ## Adding Jadler to Your Project
 
-The easiest way to add Jadler to a Maven based project is putting a ```jadler-all``` dependency to the ```pom.xml``` file:
+The easiest way to add Jadler to a Maven based project is putting the ```jadler-all``` dependency to the ```pom.xml``` file:
 
 ```xml
 <dependency>
@@ -13,3 +13,6 @@ The easiest way to add Jadler to a Maven based project is putting a ```jadler-al
 The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all/pom.xml) artifact automatically adds all Jadler components.
 
 ## Fine Tuning the Jadler Inclusion
+Instead of adding all Jadler components automatically to your project you can just specify the modules you really need. Jadler consists of following modules:
+
+### ```jadler-core```
