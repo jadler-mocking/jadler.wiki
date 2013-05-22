@@ -16,4 +16,4 @@ The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all
 Instead of adding all Jadler components automatically to your project you can just specify the modules you really need. Jadler consists of following modules:
 
 * ```jadler-core``` - base Jadler module, mandatory for Jadler usage
-* ```jadler-jetty``` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used.
+* ```jadler-jetty``` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used (which is by default).
