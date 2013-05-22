@@ -36,3 +36,6 @@ To add both modules to a Maven based projects just put the following dependencie
     <scope>test</scope>
 </dependency>
 ```
+
+### Jadler & JUnit 
+It comes as no surprise that Jadler will be very often used in conjunction with[JUnit](http://junit.org/).
