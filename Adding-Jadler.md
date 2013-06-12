@@ -1,4 +1,4 @@
-### Adding Jadler to Your Project
+## ### Adding Jadler to Your Project
 
 The easiest way to add Jadler to a Maven based project is putting the ```jadler-all``` dependency to the ```pom.xml``` file:
 
@@ -57,3 +57,5 @@ To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifa
     <scope>test</scope>
 </dependency>
 ```
+
+More on the topic can be found in [What's up with the JUnit and Hamcrest Dependencies?](http://java.dzone.com/articles/whats-junit-and-hamcrest).
