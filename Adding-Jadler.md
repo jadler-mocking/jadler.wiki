@@ -1,4 +1,4 @@
-## ### Adding Jadler to Your Project
+### Adding Jadler to Your Project
 
 The easiest way to add Jadler to a Maven based project is putting the ```jadler-all``` dependency to the ```pom.xml``` file:
 
