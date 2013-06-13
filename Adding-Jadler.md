@@ -38,7 +38,7 @@ To add both modules to a Maven based projects just put the following dependencie
 ```
 
 ### Jadler & JUnit 
-It comes as no surprise that Jadler will be very often used in conjunction with [JUnit](http://junit.org/). However there's a catch when using JUnit prior the 4.11 version since it has few Hamcrest classes coming from the old 1.1 version embedded while Jadler requires the newest 1.3 version.
+It comes as no surprise that Jadler will be very often used in conjunction with [JUnit](http://junit.org/). However there's a catch when using JUnit prior the 4.11 version since it has few Hamcrest classes coming from the old 1.1 version embedded (_inlined_) while Jadler requires the newest 1.3 version.
 
 To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifact instead of the more common ```junit```:
 
@@ -54,7 +54,12 @@ To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifa
     <groupId>junit</groupId>
     <artifactId>junit-dep</artifactId>
     <version>4.10</version>
-    <scope>test</scope>
+    <exclusions>
+        <exclusion>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-core</artifactId>
+        </exclusion>
+    </exclusions>
 </dependency>
 ```
 
