@@ -69,7 +69,7 @@ To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifa
 </dependencies>
 ```
 
-The exclusion to ensure Maven doesn't resolve the ```hamcrest-core``` dependency in favor of the old 1.1 version. Instead of an exclusion one can use a dependency management section:
+The exclusion ensures Maven doesn't resolve the ```hamcrest-core``` dependency in favor of the old 1.1 version. Instead of an exclusion one can use a dependency management section:
 
 ```xml
 <dependencyManagement>
