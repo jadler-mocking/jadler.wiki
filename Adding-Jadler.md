@@ -3,12 +3,14 @@
 The easiest way to add Jadler to a Maven based project is putting the ```jadler-all``` dependency to the ```pom.xml``` file:
 
 ```xml
-<dependency>
-    <groupId>net.jadler</groupId>
-    <artifactId>jadler-all</artifactId>
-    <version>0.9.5</version>
-    <scope>test</scope>
-</dependency>
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-all</artifactId>
+        <version>0.9.5</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
 ```
 
 The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all/pom.xml) artifact automatically adds all Jadler components.
@@ -22,19 +24,21 @@ Instead of adding all Jadler components automatically to your project you can ju
 To add both modules to a Maven based projects just put the following dependencies to the ```pom.xml``` file:
 
 ```xml
-<dependency>
-    <groupId>net.jadler</groupId>
-    <artifactId>jadler-core</artifactId>
-    <version>0.9.5</version>
-    <scope>test</scope>
-</dependency>
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-core</artifactId>
+        <version>0.9.5</version>
+        <scope>test</scope>
+    </dependency>
 
-<dependency>
-    <groupId>net.jadler</groupId>
-    <artifactId>jadler-jetty</artifactId>
-    <version>0.9.5</version>
-    <scope>test</scope>
-</dependency>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-jetty</artifactId>
+        <version>0.9.5</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
 ```
 
 ### Jadler & JUnit 
@@ -43,24 +47,56 @@ It comes as no surprise that Jadler will be very often used in conjunction with 
 To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifact instead of the more common ```junit```:
 
 ```xml
-<dependency>
-    <groupId>net.jadler</groupId>
-    <artifactId>jadler-all</artifactId>
-    <version>0.9.5</version>
-    <scope>test</scope>
-</dependency>
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-all</artifactId>
+        <version>0.9.5</version>
+        <scope>test</scope>
+    </dependency>
 
-<dependency>
-    <groupId>junit</groupId>
-    <artifactId>junit-dep</artifactId>
-    <version>4.10</version>
-    <exclusions>
-        <exclusion>
+    <dependency>
+        <groupId>junit</groupId>
+        <artifactId>junit-dep</artifactId>
+        <version>4.10</version>
+        <exclusions>
+            <exclusion>
+                <groupId>org.hamcrest</groupId>
+                <artifactId>hamcrest-core</artifactId>
+            </exclusion>
+        </exclusions>
+    </dependency>
+</dependencies>
+```
+
+The ```exclusion``` to ensure Maven doesn't resolve the ```hamcrest-core``` dependency in favor of the old 1.1 version. Instead of a dependency exclusion one can use a dependency management section instead:
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
             <groupId>org.hamcrest</groupId>
             <artifactId>hamcrest-core</artifactId>
-        </exclusion>
-    </exclusions>
-</dependency>
+            <version>1.3</version>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
+
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-all</artifactId>
+        <version>0.9.5</version>
+        <scope>test</scope>
+    </dependency>
+
+    <dependency>
+        <groupId>junit</groupId>
+        <artifactId>junit-dep</artifactId>
+        <version>4.10</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
 ```
 
 More on the topic can be found in [What's up with the JUnit and Hamcrest Dependencies?](http://java.dzone.com/articles/whats-junit-and-hamcrest).
