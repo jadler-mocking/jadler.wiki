@@ -98,4 +98,4 @@ The exclusion ensures Maven doesn't resolve the ```hamcrest-core``` dependency i
     </dependency>
 </dependencies>
 ```
-The dependency section explicitly states which version of a library must be enforced. More on the topic can be found in [What's up with the JUnit and Hamcrest Dependencies?](http://java.dzone.com/articles/whats-junit-and-hamcrest).
+The dependency section explicitly enforces a specific version of a library. More on the topic can be found in [What's up with the JUnit and Hamcrest Dependencies?](http://java.dzone.com/articles/whats-junit-and-hamcrest).
