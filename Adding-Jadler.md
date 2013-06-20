@@ -101,4 +101,6 @@ The exclusion ensures Maven doesn't resolve the ```hamcrest-core``` dependency i
 The dependency section explicitly enforces a specific version of a library. More on the topic can be found in [What's up with the JUnit and Hamcrest Dependencies?](http://java.dzone.com/articles/whats-junit-and-hamcrest).
 
 ### Jadler & Mockito
-[Mockito](http://mockito.org) is another library Jadler will be very often used along with..
+[Mockito](http://mockito.org) is another library Jadler will be very often used along with.
+
+The ```mockito-all``` module has few Hamcrest classes (in 1.1 version) embedded as well so [it's necessary to add ```jadler-core``` instead](http://code.google.com/p/mockito/wiki/DeclaringMockitoDependency).
