@@ -129,3 +129,33 @@ The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedde
     </dependency>
 </dependencies>
 ```
+
+A ```dependency-management``` section can be used of course as well:
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>org.hamcrest</groupId>
+            <artifactId>hamcrest-core</artifactId>
+            <version>1.3</version>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
+
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-all</artifactId>
+        <version>0.9.5</version>
+        <scope>test</scope>
+    </dependency>
+
+    <dependency>
+        <groupId>org.mockito</groupId>
+        <artifactId>mockito-core</artifactId>
+        <version>1.9.5</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
+```
