@@ -160,3 +160,35 @@ A ```dependency-management``` section can be used of course as well:
     </dependency>
 </dependencies>
 ```
+
+### Conclusion
+When using Jadler in your project it's always good to check which version Hamcrest (specifically ```hamcrest-core```) was resolved to. This can be done using ```mvn dependency:tree```:
+
+```
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building jadler-dependency-example 1.0.0-SNAPSHOT
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] net.jadler:jadler-dependency-example:jar:1.0.0-SNAPSHOT
+[INFO] +- net.jadler:jadler-all:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  +- net.jadler:jadler-core:jar:1.0.0-SNAPSHOT:compile
+[INFO] |  |  +- org.slf4j:slf4j-api:jar:1.7.2:compile
+[INFO] |  |  +- org.hamcrest:hamcrest-library:jar:1.3:compile
+[INFO] |  |  +- commons-io:commons-io:jar:2.4:compile
+[INFO] |  |  +- commons-lang:commons-lang:jar:2.6:compile
+[INFO] |  |  \- commons-collections:commons-collections:jar:3.2.1:compile
+[INFO] |  \- net.jadler:jadler-jetty:jar:1.0.0-SNAPSHOT:compile
+[INFO] |     +- javax.servlet:servlet-api:jar:2.5:compile
+[INFO] |     \- org.eclipse.jetty:jetty-server:jar:7.1.6.v20100715:compile
+[INFO] |        +- org.eclipse.jetty:jetty-continuation:jar:7.1.6.v20100715:compile
+[INFO] |        \- org.eclipse.jetty:jetty-http:jar:7.1.6.v20100715:compile
+[INFO] |           \- org.eclipse.jetty:jetty-io:jar:7.1.6.v20100715:compile
+[INFO] |              \- org.eclipse.jetty:jetty-util:jar:7.1.6.v20100715:compile
+[INFO] +- org.mockito:mockito-core:jar:1.9.5:compile
+[INFO] |  +- org.hamcrest:hamcrest-core:jar:1.3:compile
+[INFO] |  \- org.objenesis:objenesis:jar:1.0:compile
+[INFO] \- junit:junit-dep:jar:4.10:compile
+
+```
