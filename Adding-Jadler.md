@@ -103,7 +103,26 @@ The dependency section explicitly enforces a specific version of a library. More
 ### Jadler & Mockito
 [Mockito](http://mockito.org) is another library Jadler will be very often used along with.
 
-The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedded as well so [it's necessary to add ```mockito-core``` instead](http://code.google.com/p/mockito/wiki/DeclaringMockitoDependency). And since ```mockito-core``` depends on ```hamcrest-core``` version 1.1, it must be excluded in the exactly same way as already described before (either using an exclusion or a ```dependency-management``` section):
+The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedded as well so [it's necessary to add ```mockito-core``` instead](http://code.google.com/p/mockito/wiki/DeclaringMockitoDependency). And since ```mockito-core``` depends on ```hamcrest-core``` version 1.1, it must be excluded in the exactly same way as already described before:
 
 ```xml
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-all</artifactId>
+        <version>0.9.5</version>
+    </dependency>
+
+    <dependency>
+        <groupId>org.mockito</groupId>
+        <artifactId>mockito-core</artifactId>
+        <version>1.9.5</version>
+        <exclusions>
+            <exclusion>
+                <groupId>org.hamcrest</groupId>
+                <artifactId>hamcrest-core</artifactId>
+            </exclusion>
+        </exclusions>
+    </dependency>
+</dependencies>
 ```
