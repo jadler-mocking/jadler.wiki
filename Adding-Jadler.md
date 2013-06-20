@@ -162,9 +162,9 @@ A ```dependency-management``` section can be used of course as well:
 ```
 
 ### Conclusion
-When using Jadler in your project it's always good to check which version Hamcrest (specifically ```hamcrest-core```) was resolved to. This can be done using ```mvn dependency:tree```:
+When using Jadler in your project it's always good to check which version Hamcrest (specifically `hamcrest-core`) was resolved to. This can be done using `mvn dependency:tree`:
 
-```
+```plain
 [INFO] Scanning for projects...
 [INFO]                                                                         
 [INFO] ------------------------------------------------------------------------
