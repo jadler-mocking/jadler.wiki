@@ -13,10 +13,10 @@ The easiest way to add Jadler to a Maven based project is putting the ```jadler-
 </dependencies>
 ```
 
-The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all/pom.xml) artifact automatically adds all Jadler components.
+The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all/pom.xml) artifact adds all Jadler components automatically.
 
 ###  Fine Tuning the Jadler Inclusion
-Instead of adding all Jadler components automatically to your project you can just specify the modules you really need. Jadler consists of following modules:
+Instead of adding all Jadler components automatically to your project you can just specify the artifacts you really need. Jadler consists of following modules:
 
 * ```jadler-core``` - base Jadler module, mandatory for Jadler usage
 * ```jadler-jetty``` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used.
@@ -99,12 +99,13 @@ The exclusion ensures Maven doesn't resolve the ```hamcrest-core``` dependency i
     </dependency>
 </dependencies>
 ```
+
 The dependency section explicitly enforces a specific version of a library. More on the topic can be found in [What's up with the JUnit and Hamcrest Dependencies?](http://java.dzone.com/articles/whats-junit-and-hamcrest).
 
 ### Jadler & Mockito
-[Mockito](http://mockito.org) is another library Jadler will be very often used along with.
+[Mockito](http://mockito.org) is another library Jadler will be very often used along with. And there is a very similar catch as described in the JUnit section.
 
-The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedded as well so [it's necessary to add ```mockito-core``` instead](http://code.google.com/p/mockito/wiki/DeclaringMockitoDependency). And since ```mockito-core``` depends on ```hamcrest-core``` version 1.1, it must be excluded in the exactly same way as already described before:
+The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedded so [it's necessary to use ```mockito-core``` instead](http://code.google.com/p/mockito/wiki/DeclaringMockitoDependency). And since ```mockito-core``` depends on ```hamcrest-core``` version 1.1, it must be excluded in the exactly same way as already described before:
 
 ```xml
 <dependencies>
