@@ -1,4 +1,4 @@
-[![Build Status](https://api.travis-ci.org/jadler-mocking/jadler.png)](https://api.travis-ci.org/jadler-mocking/jadler)
+[![Build Status](https://api.travis-ci.org/jadler-mocking/jadler.png)](https://travis-ci.org/jadler-mocking/jadler)
 
 Welcome to Jadler, Java http mocking library.
 
