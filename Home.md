@@ -33,16 +33,16 @@ public void deleteAccount() {
 
     onRequest()
         .havingMethodEqualTo("DELETE")
-        .havingPathEqualTo("/accounts/" + ID)
+        .havingPathEqualTo("/accounts/1")
     .respond()
         .withStatus(204);
 
-    final AccountManager am = new AccountManagerImpl("http", "localhost", port());
-    final Account account = am.deleteAccount(ID);
+    final AccountService service = new AccountServiceRestImpl("http", "localhost", port());
+    service.deleteAccount(1);
      
     verifyThatRequest()
         .havingMethodEqualTo("DELETE")
-        .havingPathEqualTo("/accounts/" + ID)
+        .havingPathEqualTo("/accounts/1")
     .receivedOnce();
 }
 ```
