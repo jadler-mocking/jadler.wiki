@@ -29,7 +29,8 @@ public void getAccount() {
 
 
 @Test
-public void getAccount() {
+public void deleteAccount() {
+
     onRequest()
         .havingMethodEqualTo("DELETE")
         .havingPathEqualTo("/accounts/" + ID)
@@ -37,7 +38,6 @@ public void getAccount() {
         .withStatus(204);
 
     final AccountManager am = new AccountManagerImpl("http", "localhost", port());
-
     final Account account = am.deleteAccount(ID);
      
     verifyThatRequest()
