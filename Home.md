@@ -26,6 +26,25 @@ public void getAccount() {
     assertThat(account, is(notNullValue()));
     assertThat(account.getId(), is(1));
 }
+
+
+@Test
+public void getAccount() {
+    onRequest()
+        .havingMethodEqualTo("DELETE")
+        .havingPathEqualTo("/accounts/" + ID)
+    .respond()
+        .withStatus(204);
+
+    final AccountManager am = new AccountManagerImpl("http", "localhost", port());
+
+    final Account account = am.deleteAccount(ID);
+     
+    verifyThatRequest()
+        .havingMethodEqualTo("DELETE")
+        .havingPathEqualTo("/accounts/" + ID)
+    .receivedOnce();
+}
 ```
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
