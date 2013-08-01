@@ -47,7 +47,7 @@ public void deleteAccount() {
 }
 ```
 
-* [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html)
+* [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html) (embedded to the `net.jadler.Jadler` class)
 * [Complete Documentation](http://jadler-mocking.github.com/jadler/)
 
 # What's new
