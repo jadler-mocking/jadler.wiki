@@ -2,7 +2,7 @@
 
 Welcome to Jadler, Java http mocking library.
 
-If you need a simple way to create a stub http server in your integration tests, look no further! Writing tests for http client applications can be as easy as:
+If you need a simple way to create a stub http server in your integration tests and do some http communication mocking, look no further! Writing tests for http client applications can be as easy as:
 
 ```java
 @Test
@@ -51,6 +51,9 @@ public void deleteAccount() {
 * [Complete Documentation](http://jadler-mocking.github.com/jadler/)
 
 # What's new
+## 2013-07-01
+Jadler 1.0.0 released! The first stable version is finally out! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@lukas-krecan](https://github.com/lukas-krecan) for their contributions and reviews!
+
 ## 2013-03-18
 Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@jumarko](https://github.com/jumarko) for their contributions!
 
