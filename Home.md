@@ -54,11 +54,11 @@ public void deleteAccount() {
 ## 2013-07-01
 Jadler 1.0.0 released! The first stable version is finally out! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@lukas-krecan](https://github.com/lukas-krecan) for their contributions and reviews!
 
-## 2013-03-18
-Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@jumarko](https://github.com/jumarko) for their contributions!
-
 * [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
 * [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
+
+## 2013-03-18
+Jadler 0.9.5 released! Special thanks to [@benky](https://github.com/Benky), [@liry](https://github.com/liry) and [@jumarko](https://github.com/jumarko) for their contributions!
 
 
 # Adding Jadler
