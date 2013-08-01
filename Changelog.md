@@ -4,6 +4,7 @@
 * methods for matching a request by its path renamed from `havingURI` (`havingURIEqualTo`) to more accurate `havingPath` (`havingPathEqualTo`): https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/RequestMatching.java#L80
 * the method for setting a stub response delay renamed from `withTimeout` to more accurate `withDelay`: https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/ResponseStubbing.java#L122
 * a `JadlerMocker` instance can now be disposed using a `close` method instead of a `stop` method. Once Jadler is switched to Java 7 `AutoCloseable` will be retrofitted easily: https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/JadlerMocker.java#L138
+* a custom request abstraction introduced and used across the whole library: https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/Request.java
 
 ## 0.9.5
 * first public version
