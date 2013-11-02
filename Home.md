@@ -73,7 +73,7 @@ public void getFile() throws IOException{
 * [Complete Documentation](http://jadler-mocking.github.com/jadler/)
 
 # What's new
-
+* don't forget to follow Jadler on Twitter: [@JadlerMocker](https://twitter.com/JadlerMocker)
 * [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
 * [Roadmap](https://github.com/jadler-mocking/jadler/wiki/Roadmap)
 
