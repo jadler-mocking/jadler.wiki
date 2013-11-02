@@ -7,7 +7,7 @@ The easiest way to add Jadler to a Maven based project is putting the ```jadler-
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <scope>test</scope>
     </dependency>
 </dependencies>
@@ -28,14 +28,14 @@ To add both modules to a Maven based projects just put the following dependencie
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-core</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <scope>test</scope>
     </dependency>
 
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-jetty</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <scope>test</scope>
     </dependency>
 </dependencies>
