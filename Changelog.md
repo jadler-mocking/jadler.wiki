@@ -1,6 +1,6 @@
 ## 1.1.0
-* stub http responses can now be defined dynamically using the [net.jadler.stubbing.Responder](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/stubbing/Responder.java) via the new [net.jadler.stubbing.RequestStubbing#respondUsing(Responder)](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/stubbing/RequestStubbing.java#L30) method
-* a reset method added: [net.jadler.JadlerMocker#reset()](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/JadlerMocker.java#L356)
+* stub http responses can now be defined dynamically using the [net.jadler.stubbing.Responder](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/stubbing/Responder.java) interface via the new [net.jadler.stubbing.RequestStubbing#respondUsing(Responder)](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/stubbing/RequestStubbing.java#L30) method
+* a  [reset method](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/JadlerMocker.java#L356) added for the [net.jadler.JadlerMocker](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/JadlerMocker.java) class
 
 ## 1.0.0
 * first stable version
