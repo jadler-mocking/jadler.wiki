@@ -1,4 +1,2 @@
-## 1.1.0
+## 1.2.0
 * https support
-* jUnit support improvement
-* advanced stubbing options (returning a stub response dynamically using an anonymous class/closure)
