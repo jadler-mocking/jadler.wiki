@@ -1,3 +1,7 @@
+## 1.1.1
+* [jadler-junit](https://github.com/jadler-mocking/jadler/blob/42a429ca31ae12c36ed8faf90014c91fa7a1e3c8/jadler-junit/pom.xml) artifact added, contains specific support for jUnit testing
+** [net.jadler.junit.rule.JadlerRule](https://github.com/jadler-mocking/jadler/blob/42a429ca31ae12c36ed8faf90014c91fa7a1e3c8/jadler-junit/src/main/java/net/jadler/junit/rule/JadlerRule.java) jUnit rule added for easy Jadler lifecycle management
+
 ## 1.1.0
 * stub http responses can now be defined dynamically using the [net.jadler.stubbing.Responder](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/stubbing/Responder.java) interface via the new [net.jadler.stubbing.RequestStubbing#respondUsing(Responder)](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/stubbing/RequestStubbing.java#L30) method
 * a  [reset method](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/JadlerMocker.java#L356) added for the [net.jadler.JadlerMocker](https://github.com/jadler-mocking/jadler/blob/0dff7a0c8cbfd07d5e3f54a5f87f94e1ede021bc/jadler-core/src/main/java/net/jadler/JadlerMocker.java) class
