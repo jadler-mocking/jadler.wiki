@@ -59,7 +59,7 @@ To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifa
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.0</version>
+        <version>1.1.1</version>
         <scope>test</scope>
     </dependency>
 
@@ -95,7 +95,7 @@ The exclusion ensures Maven doesn't resolve the ```hamcrest-core``` dependency i
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.0</version>
+        <version>1.1.1</version>
         <scope>test</scope>
     </dependency>
 
@@ -120,7 +120,7 @@ The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedde
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.0</version>
+        <version>1.1.1</version>
         <scope>test</scope>
     </dependency>
 
@@ -156,7 +156,7 @@ A ```dependency-management``` section can be used of course as well:
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.0</version>
+        <version>1.1.1</version>
         <scope>test</scope>
     </dependency>
 
