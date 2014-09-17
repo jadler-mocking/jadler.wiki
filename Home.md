@@ -57,7 +57,7 @@ public void getFile() throws IOException{
         .havingPathEqualTo("/getExcelFile")
     .respond()
         .withBody(bytes)
-	.withContentType("applicatoin/vnd.ms-excel")
+	.withContentType("application/vnd.ms-excel")
 	.withHeader("Content-Length", Integer.toString(bytes.length));
 	     
     HttpClient client = new HttpClient(new MultiThreadedHttpConnectionManager());
