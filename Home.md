@@ -74,7 +74,7 @@ public void getFile() throws IOException{
 
 # What's new
 * don't forget to follow Jadler on Twitter to learn easily about new releases and features: [@JadlerMocker](https://twitter.com/JadlerMocker)
-* [Changelog](https://github.com/jadler-mocking/jadler/wiki/Changelog)
+* [Changelog](https://github.com/jadler-mocking/jadler/blob/master/RELEASENOTES.md)
 
 ## 2014-06-07
 New minor version 1.1.1 is now available thanks to a contribution from [christiangalsterer](https://github.com/christiangalsterer)!
