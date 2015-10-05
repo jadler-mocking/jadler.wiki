@@ -76,6 +76,9 @@ public void getFile() throws IOException{
 * don't forget to follow Jadler on Twitter to learn easily about new releases and features: [@JadlerMocker](https://twitter.com/JadlerMocker)
 * [Changelog](https://github.com/jadler-mocking/jadler/blob/master/RELEASENOTES.md)
 
+## 2015-10-05
+New minor version 1.1.2 is now available. Thanks to [rosell](https://github.com/rosell) for filing a bug report!
+
 ## 2014-06-07
 New minor version 1.1.1 is now available thanks to a contribution from [christiangalsterer](https://github.com/christiangalsterer)!
 
@@ -96,7 +99,7 @@ To add Jadler to your Java project just put the following dependency to the Mave
 <dependency>
     <groupId>net.jadler</groupId>
     <artifactId>jadler-all</artifactId>
-    <version>1.1.1</version>
+    <version>1.1.2</version>
     <scope>test</scope>
 </dependency>
 ```
