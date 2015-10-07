@@ -77,7 +77,7 @@ public void getFile() throws IOException{
 * [Changelog](https://github.com/jadler-mocking/jadler/blob/master/RELEASENOTES.md)
 
 ## 2015-10-05
-New minor version 1.1.2 is now available. Thanks to [lukas-krecan](https://github.com/lukas-krecan) and [rosell](https://github.com/rosell) for their contributions and bug reports!
+New minor version 1.1.2 is now available. Thanks to [lukas-krecan](https://github.com/lukas-krecan) and [rosell](https://github.com/rosell) for their contribution and bug reports! [Read more about the release](https://github.com/jadler-mocking/jadler/wiki/What's-new-in-1.1.2).
 
 ## 2014-06-07
 New minor version 1.1.1 is now available thanks to a contribution from [christiangalsterer](https://github.com/christiangalsterer)!
