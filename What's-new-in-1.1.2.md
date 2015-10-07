@@ -11,4 +11,4 @@ public void setUp() {
 Once the request recording has been disabled, calling `verifyThatRequest()` will result in an `IllegalStateException`.
 
 # Using Jadler and jUnit with a timeout defined
-a bug preventing usage of the net.jadler.Jadler facade in conjunction with a jUnit test with a defined timeout value fixed.
+A bug preventing usage of `Jadler` facade in conjunction with a jUnit test with a defined timeout value (`@Test(timeout=10000L)`) fixed.
