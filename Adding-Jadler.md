@@ -7,45 +7,67 @@ The easiest way to add Jadler to a Maven based project is putting the ```jadler-
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 </dependencies>
 ```
 
-The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all/pom.xml) artifact adds all Jadler components automatically.
+The [jadler-all](https://github.com/jadler-mocking/jadler/blob/master/jadler-all/pom.xml) artifact adds all necessary Jadler components (`jadler-core`, `jadler-jetty` and `jadler-junit`) automatically.
 
 ###  Fine Tuning the Jadler Inclusion
 Instead of adding all Jadler components automatically to your project you can just specify the artifacts you really need. Jadler consists of following modules:
 
-* ```jadler-core``` - base Jadler module, mandatory for Jadler usage
-* ```jadler-jetty``` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used.
-* ```jadler-junit``` - jUnit specific support
+* `jadler-core` - base Jadler module, mandatory for Jadler usage
+* `jadler-jetty` - [Jetty](http://www.eclipse.org/jetty/) based implementation of an [http stub server](https://github.com/jadler-mocking/jadler/blob/master/jadler-core/src/main/java/net/jadler/stubbing/server/StubHttpServer.java). This dependency is necessary if the default Jetty based stub server is intended to be used.
+* `jadler-junit` - jUnit specific support
+* `jadler-jdk` - an alternative implementation of the stub server using the [com.sun.net.httpserver package](http://docs.oracle.com/javase/6/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/package-summary.html).
 
-To add all modules to a Maven based projects just put the following dependencies to the ```pom.xml``` file:
+For example, if you want to use the standard Jetty stub server implementation and no jUnit support is needed, you can just put these two modules to the ```pom.xml``` file:
 
 ```xml
 <dependencies>
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-core</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-jetty</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
+        <scope>test</scope>
+    </dependency>
+</dependencies>
+```
+
+And vice versa, if the alternative `httpserver` implementation will be used as well as the jUnit support, you can just use the following configuration:
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-core</artifactId>
+        <version>1.2.0</version>
+        <scope>test</scope>
+    </dependency>
+
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-jdk</artifactId>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-junit</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
+
 </dependencies>
 ```
 
@@ -59,7 +81,7 @@ To include JUnit prior 4.11 to your Maven project use the ```junit-dep``` artifa
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 
@@ -95,7 +117,7 @@ The exclusion ensures Maven doesn't resolve the ```hamcrest-core``` dependency i
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 
@@ -156,7 +178,7 @@ A ```dependency-management``` section can be used of course as well:
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 
@@ -180,14 +202,14 @@ When using Jadler in your project it's always good to check which version Hamcre
 [INFO] ------------------------------------------------------------------------
 [INFO] 
 [INFO] net.jadler:jadler-dependency-example:jar:1.0.0-SNAPSHOT
-[INFO] +- net.jadler:jadler-all:jar:1.1.2:compile
-[INFO] |  +- net.jadler:jadler-core:jar:1.1.2:compile
+[INFO] +- net.jadler:jadler-all:jar:1.2.0:compile
+[INFO] |  +- net.jadler:jadler-core:jar:1.2.0:compile
 [INFO] |  |  +- org.slf4j:slf4j-api:jar:1.7.2:compile
 [INFO] |  |  +- org.hamcrest:hamcrest-library:jar:1.3:compile
 [INFO] |  |  +- commons-io:commons-io:jar:2.4:compile
 [INFO] |  |  +- commons-lang:commons-lang:jar:2.6:compile
 [INFO] |  |  \- commons-collections:commons-collections:jar:3.2.1:compile
-[INFO] |  \- net.jadler:jadler-jetty:jar:1.1.2:compile
+[INFO] |  \- net.jadler:jadler-jetty:jar:1.2.0:compile
 [INFO] |     +- javax.servlet:servlet-api:jar:2.5:compile
 [INFO] |     \- org.eclipse.jetty:jetty-server:jar:7.1.6.v20100715:compile
 [INFO] |        +- org.eclipse.jetty:jetty-continuation:jar:7.1.6.v20100715:compile
