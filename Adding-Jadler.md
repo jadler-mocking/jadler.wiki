@@ -142,7 +142,7 @@ The ```mockito-all``` artifact has few Hamcrest classes (in 1.1 version) embedde
     <dependency>
         <groupId>net.jadler</groupId>
         <artifactId>jadler-all</artifactId>
-        <version>1.1.2</version>
+        <version>1.2.0</version>
         <scope>test</scope>
     </dependency>
 
