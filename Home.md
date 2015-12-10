@@ -10,7 +10,7 @@ public void getAccount() {
 
     onRequest()
         .havingMethodEqualTo("GET")
-        .havingURIEqualTo("/accounts/1")
+        .havingPathEqualTo("/accounts/1")
         .havingBody(isEmptyOrNullString())
         .havingHeaderEqualTo("Accept", "application/json")
     .respond()
