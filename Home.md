@@ -99,7 +99,7 @@ To add Jadler to your Java project just put the following dependency to the Mave
 <dependency>
     <groupId>net.jadler</groupId>
     <artifactId>jadler-all</artifactId>
-    <version>1.1.2</version>
+    <version>1.2.0</version>
     <scope>test</scope>
 </dependency>
 ```
