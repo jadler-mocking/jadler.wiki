@@ -1,1 +1,3 @@
-tbd
+A stub http server is a necessary Jadler component which accepts all incoming http requests during the integration test execution and produces http responses. This component is pluggable (and therefore interchangeable), the implementation requires to implement the [StubHttpServer](link) interface and stick to the contract described by it.
+
+Jadler provides a standard implementation of the stub server built upon the Jetty http server. TBD
