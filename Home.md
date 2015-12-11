@@ -14,7 +14,7 @@ public void getAccount() {
         .havingBody(isEmptyOrNullString())
         .havingHeaderEqualTo("Accept", "application/json")
     .respond()
-        .withTimeout(2, SECONDS)
+        .withDelay(2, SECONDS)
         .withStatus(200)
         .withBody("{\\"account\\":{\\"id\\" : 1}}")
         .withEncoding(Charset.forName("UTF-8"))
