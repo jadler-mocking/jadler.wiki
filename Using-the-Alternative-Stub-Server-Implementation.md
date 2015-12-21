@@ -7,4 +7,23 @@ If you encounter such a problem you can use an alternative implementation of the
 So if you come to a conclusion that the alternative stub server implementation might be handy in your testing environment, just follow the following steps.
 
 ## Configuring Your Project
-To use Jadler with the alternative stub server implementation you have to specify the Jadler artifacts explicitly instead of using the `jadler-all` package ([more on the topic](https://github.com/jadler-mocking/jadler/wiki/Adding-Jadler)).
+To use Jadler with the alternative stub server implementation you have to specify the Jadler artifacts explicitly instead of using the `jadler-all` package ([more on the topic](https://github.com/jadler-mocking/jadler/wiki/Adding-Jadler)):
+
+```
+<dependencies>
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-core</artifactId>
+        <version>1.2.0</version>
+        <scope>test</scope>
+    </dependency>
+
+    <dependency>
+        <groupId>net.jadler</groupId>
+        <artifactId>jadler-jdk</artifactId>
+        <version>1.2.0</version>
+        <scope>test</scope>
+    </dependency>
+
+</dependencies>
+```
