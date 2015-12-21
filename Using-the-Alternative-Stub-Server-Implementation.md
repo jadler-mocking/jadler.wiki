@@ -36,6 +36,7 @@ import static net.jadler.Jadler.initJadlerUsing;
 import static net.jadler.Jadler.closeJadler;
 
 ...
+
 @Before
 public void setUp() {
     initJadlerUsing(new JdkStubHttpServer());
@@ -47,3 +48,4 @@ public void tearDown() {
 }
 
 ```
+And that's it, Jadler will use the alternative stub server for all tests in this suite. Please note the [jUnit Jadler rule](https://github.com/jadler-mocking/jadler/blob/master/jadler-junit/src/main/java/net/jadler/junit/rule/JadlerRule.java) doesn't support custom stub servers yet.
