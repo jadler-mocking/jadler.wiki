@@ -27,3 +27,23 @@ To use Jadler with the alternative stub server implementation you have to specif
 
 </dependencies>
 ```
+## Setting Jadler to Use the Alternative Server
+Once the artifacts are available on the classpath all you have to do is configuring Jadler in the following way:
+
+```
+import net.jadler.stubbing.server.jdk.JdkStubHttpServer;
+import static net.jadler.Jadler.initJadlerUsing;
+import static net.jadler.Jadler.closeJadler;
+
+...
+@Before
+public void setUp() {
+    initJadlerUsing(new JdkStubHttpServer());
+}
+
+@After
+public void tearDown() {
+    closeJadler();
+}
+
+```
