@@ -45,28 +45,6 @@ public void deleteAccount() {
         .havingPathEqualTo("/accounts/1")
     .receivedOnce();
 }
-
-@Test
-public void getFile() throws IOException{
-    initJadlerListeningOn(8081).that().respondsWithDefaultStatus(200);
-    String fileService = "http://localhost:8081/getExcelFile";
-
-    byte[] bytes = IOUtils.toByteArray(new FileInputStream(myExcelFile));
-        
-    onRequest()
-        .havingPathEqualTo("/getExcelFile")
-    .respond()
-        .withBody(bytes)
-	.withContentType("application/vnd.ms-excel")
-	.withHeader("Content-Length", Integer.toString(bytes.length));
-	     
-    HttpClient client = new HttpClient(new MultiThreadedHttpConnectionManager());
-    GetMethod get = new GetMethod(new URL(fileService).toExternalForm());
-    int responseCode = client.executeMethod(get);
-	     
-    assertEquals(200, responseCode);
-    assertEquals(bytes.length, get.getResponseBodyAsString().getBytes().length);
-}
 ```
 
 * [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html) (embedded to the `net.jadler.Jadler` class)
