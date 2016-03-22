@@ -52,7 +52,7 @@ public void deleteAccount() {
 
 # What's new
 * don't forget to follow Jadler on Twitter to learn easily about new releases and features: [@JadlerMocker](https://twitter.com/JadlerMocker)
-* [Changelog](https://github.com/jadler-mocking/jadler/blob/master/RELEASENOTES.md)
+* [Changelog](https://github.com/jadler-mocking/jadler/blob/8a9d454cb3dbf174ef8a0d2d25336b37a8ec71e0/RELEASENOTES.md)
 
 ## 2015-12-29
 New version 1.2.0 is now available. Thanks to [lukas-krecan](https://github.com/lukas-krecan) for the contribution! [Read more about the release](https://github.com/jadler-mocking/jadler/wiki/What's-new-in-1.2.0).
@@ -80,7 +80,7 @@ To add Jadler to your Java project just put the following dependency to the Mave
 <dependency>
     <groupId>net.jadler</groupId>
     <artifactId>jadler-all</artifactId>
-    <version>1.2.0</version>
+    <version>1.3.0</version>
     <scope>test</scope>
 </dependency>
 ```
