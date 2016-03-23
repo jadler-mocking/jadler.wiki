@@ -47,7 +47,7 @@ public final JadlerRule rule = new JadlerRule()
         .withRequestsRecordingDisabled();
 ```
 
-It also allows to set a specific stub server instance now:
+It also allows to set up a specific stub server instance now:
 
 ```
 public final JadlerRule rule = new JadlerRule(new JdkStubHttpServer());
@@ -56,5 +56,13 @@ public final JadlerRule rule = new JadlerRule(new JdkStubHttpServer());
 Please note the facade now uses the same `with*` semantics as the Jadler rule:
 
 ```
-
+initJadler()
+        .withDefaultResponseStatus(200)
+        .withDefaultResponseEncoding(Charset.forName("UTF-8"))
+        .withDefaultResponseContentType("text/html; charset=UTF-8")
+        .withDefaultResponseHeader("X-HEADER1", "value1")
+        .withDefaultResponseHeader("X-HEADER2", "value2")
+        .withRequestsRecordingDisabled();
 ```
+
+The old way of initialization using the `that()` clause is now deprecated an will be removed in the `2.0.0` release.
