@@ -65,4 +65,15 @@ initJadler()
         .withRequestsRecordingDisabled();
 ```
 
-The old way of initialization using the `that()` clause is now deprecated an will be removed in the `2.0.0` release.
+The old way of initialization using the `that()` clause is now deprecated an will be removed in the `2.0.0` release:
+
+```
+initJadler()
+        .that()        
+        .respondsWithDefaultStatus(200)
+        .respondsWithDefaultEncoding(Charset.forName("UTF-8"))
+        .respondsWithDefaultContentType("")
+        .respondsWithDefaultHeader("X-HEADER1", "value1")
+        .respondsWithDefaultHeader("X-HEADER2", "value2")
+        .skipsRequestsRecording();
+```
