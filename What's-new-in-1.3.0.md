@@ -32,3 +32,29 @@ Request #2: {method=POST, URI=http://localhost:37709/accounts, parameters=[], he
 ```
 
 And that's it, you can find where the problem is easily now.
+
+### JUnit Rule Configuration Options
+The jUnit `JadlerRule` class now allows to configure the response defaults (status, encoding, content type, headers) and the requests recording in the same way as in the Jadler facade:
+
+```
+@Rule
+public final JadlerRule rule = new JadlerRule()
+        .withDefaultResponseStatus(200)
+        .withDefaultResponseEncoding(Charset.forName("UTF-8"))
+        .withDefaultResponseContentType("")
+        .withDefaultResponseHeader("X-HEADER1", "value1")
+        .withDefaultResponseHeader("X-HEADER2", "value2")
+        .withRequestsRecordingDisabled();
+```
+
+It also allows to set a specific stub server instance now:
+
+```
+public final JadlerRule rule = new JadlerRule(new JdkStubHttpServer());
+```
+
+Please note the facade now uses the same `with*` semantics as the Jadler rule:
+
+```
+
+```
