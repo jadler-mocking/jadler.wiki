@@ -77,3 +77,6 @@ initJadler()
         .respondsWithDefaultHeader("X-HEADER2", "value2")
         .skipsRequestsRecording();
 ```
+
+### Reset method
+The (_reset_)[https://github.com/jadler-mocking/jadler/blob/8a9d454cb3dbf174ef8a0d2d25336b37a8ec71e0/jadler-core/src/main/java/net/jadler/Jadler.java#L723] method added to the Jadler facade. Please read its javadoc for details and use it as less as possible.
