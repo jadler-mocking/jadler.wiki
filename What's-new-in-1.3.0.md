@@ -80,3 +80,25 @@ initJadler()
 
 ### Reset method
 A [_reset method_](https://github.com/jadler-mocking/jadler/blob/8a9d454cb3dbf174ef8a0d2d25336b37a8ec71e0/jadler-core/src/main/java/net/jadler/Jadler.java#L723) was added to the Jadler facade. Please read its javadoc for details and use it as little as possible.
+
+### Verification Related Bug Fixed
+And finally a verification related bug was fixed in `1.3.0`. Two completely identical received requests are counted as one during a verification in `1.2.0` (and `1.2.0` only, no other versions are affected).
+
+So basically this test will fail in `1.2.0`:
+
+```
+@Test
+public void twoIdenticalRequests() throws IOException {
+    final GetMethod method = new GetMethod("http://localhost:" + port() + "/");
+    this.client.executeMethod(method);
+    this.client.executeMethod(method);
+        
+    verifyThatRequest().receivedTimes(2);
+}
+```
+
+If you use the `1.2.0` version and do verifications please upgrade to `1.3.0` as soon as possible to avoid mysteriously failing tests.
+
+***
+
+Enjoy the new Jadler version and feel free to contribute, your help will be much appreciated!
