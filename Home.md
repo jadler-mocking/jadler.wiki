@@ -54,6 +54,9 @@ public void deleteAccount() {
 * don't forget to follow Jadler on Twitter to learn easily about new releases and features: [@JadlerMocker](https://twitter.com/JadlerMocker)
 * [Changelog](https://github.com/jadler-mocking/jadler/blob/8a9d454cb3dbf174ef8a0d2d25336b37a8ec71e0/RELEASENOTES.md)
 
+## 2016-03-25
+New version 1.3.0 is now available with a lot of goodies! Thanks to [bramp](https://github.com/bramp), [liry17](https://github.com/liry17) and @Kreinoee for their contributions! 
+
 ## 2015-12-29
 New version 1.2.0 is now available. Thanks to [lukas-krecan](https://github.com/lukas-krecan) for the contribution! [Read more about the release](https://github.com/jadler-mocking/jadler/wiki/What's-new-in-1.2.0).
 
