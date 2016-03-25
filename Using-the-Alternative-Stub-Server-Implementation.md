@@ -48,4 +48,19 @@ public void tearDown() {
 }
 
 ```
-And that's it, Jadler will use the alternative stub server for all tests in this suite. Please note the [jUnit Jadler rule](https://github.com/jadler-mocking/jadler/blob/master/jadler-junit/src/main/java/net/jadler/junit/rule/JadlerRule.java) doesn't support custom stub servers yet.
+
+You can also use the [jUnit Jadler rule](https://github.com/jadler-mocking/jadler/blob/master/jadler-junit/src/main/java/net/jadler/junit/rule/JadlerRule.java) instead of the `setUp/tearDown` methods in jUnit:
+
+```
+import org.junit.Rule;
+import net.jadler.junit.rule.JadlerRule;
+import net.jadler.stubbing.server.jdk.JdkStubHttpServer;
+
+...
+
+@Rule
+public final JadlerRule rule = new JadlerRule(new JdkStubHttpServer());
+...
+```
+
+And that's it, Jadler will use the alternative stub server for all tests in this suite.
