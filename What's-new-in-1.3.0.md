@@ -41,7 +41,7 @@ The jUnit `JadlerRule` class now allows to configure the response defaults (stat
 public final JadlerRule rule = new JadlerRule()
         .withDefaultResponseStatus(200)
         .withDefaultResponseEncoding(Charset.forName("UTF-8"))
-        .withDefaultResponseContentType("")
+        .withDefaultResponseContentType("text/html; charset=UTF-8")
         .withDefaultResponseHeader("X-HEADER1", "value1")
         .withDefaultResponseHeader("X-HEADER2", "value2")
         .withRequestsRecordingDisabled();
@@ -65,14 +65,14 @@ initJadler()
         .withRequestsRecordingDisabled();
 ```
 
-The old way of initialization using the `that()` clause is now deprecated an will be removed in the `2.0.0` release:
+The old way of initialization using -the- `that()` clause is now deprecated an will be removed in the `2.0.0` release:
 
 ```
 initJadler()
         .that()        
         .respondsWithDefaultStatus(200)
         .respondsWithDefaultEncoding(Charset.forName("UTF-8"))
-        .respondsWithDefaultContentType("")
+        .respondsWithDefaultContentType("text/html; charset=UTF-8")
         .respondsWithDefaultHeader("X-HEADER1", "value1")
         .respondsWithDefaultHeader("X-HEADER2", "value2")
         .skipsRequestsRecording();
