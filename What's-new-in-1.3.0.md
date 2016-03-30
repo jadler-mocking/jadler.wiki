@@ -65,7 +65,7 @@ initJadler()
         .withRequestsRecordingDisabled();
 ```
 
-The old way of initialization using -the- `that()` clause is now deprecated an will be removed in the `2.0.0` release:
+The old way of initialization using the `that()` clause is now deprecated an will be removed in the `2.0.0` release:
 
 ```
 initJadler()
