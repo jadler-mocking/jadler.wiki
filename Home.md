@@ -1,4 +1,5 @@
 [![Build Status](https://api.travis-ci.org/jadler-mocking/jadler.png)](https://travis-ci.org/jadler-mocking/jadler)
+[![Coverity Scan Build Status](https://scan.coverity.com/projects/8402/badge.svg)](https://scan.coverity.com/projects/jadler-mocking-jadler)
 
 Welcome to Jadler, Java http mocking library.
 
