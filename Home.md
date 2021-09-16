@@ -48,8 +48,8 @@ public void deleteAccount() {
 }
 ```
 
-* [Jadler Usage Tutorial](http://jadler-mocking.github.com/jadler/net/jadler/Jadler.html) (embedded to the `net.jadler.Jadler` class)
-* [Complete Documentation](http://jadler-mocking.github.com/jadler/)
+* [Jadler Usage Tutorial](http://jadler-mocking.github.io/jadler/net/jadler/Jadler.html) (embedded to the `net.jadler.Jadler` class)
+* [Complete Documentation](http://jadler-mocking.github.io/jadler/)
 
 # What's new
 * don't forget to follow Jadler on Twitter to learn easily about new releases and features: [@JadlerMocker](https://twitter.com/JadlerMocker)
